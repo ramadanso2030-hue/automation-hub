@@ -1,0 +1,23 @@
+تسليم L07 — Colab + Python
+
+Task A — API Summary Notebook:
+أرفقت ملف L07_API_Summary.ipynb ولقطة نتيجة التشغيل L07_run_result.png.
+الـ Notebook يجلب طقس الرياض من API عامة (Open-Meteo بدون مفتاح) باستخدام
+requests، ويبني ملخصاً من خمسة أسطر من JSON. فيه خلية اختبار بمدخل ثابت
+معلوم النتيجة تنتهي بـ TEST PASSED، وخلية تعرض معالجة حقل مفقود.
+ملاحظة الخطأ: قد يرجع الـ API رداً ناقصاً أو يفشل الاتصال فينهار الكود عند
+قراءة حقل غير موجود؛ تعاملت معه بالتحقق من الحقول المطلوبة قبل بناء الملخص
+ورفع ValueError برسالة عربية واضحة، والتقاط أخطاء الاتصال بـ try/except مع
+timeout=15.
+
+Task B — Project Piece 5:
+رابط الـ Repository (Private): https://github.com/ramadanso2030-hue/automation-hub
+أضفت scripts/report.py داخل Automation Hub: يقرأ CSV مصدّراً من Hub Records
+بمكتبة csv القياسية، ويحسب إجمالي السجلات وعددها حسب status مع النسبة
+المئوية واسم الحالة بالعربية (تعديلي الشخصي)، ويعرض أحدث ثلاثة سجلات حسب
+created_at، بدون أي chat IDs أو بيانات حساسة. الملف الفارغ أو الأعمدة
+الناقصة يعطي رسالة مفهومة. إثبات التشغيل على CSV اصطناعي (8 سجلات) موجود
+في reports/summary.txt، وأمر التشغيل:
+python scripts/report.py Resources/sample_hub_records.csv --output reports/summary.txt
+
+كل البيانات اصطناعية، ولا توجد مفاتيح أو بيانات حقيقية في التسليم.

@@ -1,0 +1,13 @@
+Hub Records Summary
+===================
+Total records: 8
+
+Records by status:
+  - new (جديد): 3 (38%)
+  - done (منجز): 3 (38%)
+  - in_progress (قيد التنفيذ): 2 (25%)
+
+Latest 3 records:
+  1. [2026-12-27T09:00:00] اختبار تنبيه تلجرام (status: done)
+  2. [2026-12-26T16:40:00] ملخص نهاية الأسبوع (status: new)
+  3. [2026-12-25T11:05:00] حجز اجتماع فريق تجريبي (status: in_progress)
